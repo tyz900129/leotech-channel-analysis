@@ -1,0 +1,10 @@
+PySide6>=6.6
+openpyxl>=3.1
+
+# 仅 scripts/build_exe.py（打包 exe）需要
+pyinstaller>=6.10
+# 仅 scripts/make_icon.py（生成图标）需要
+pillow>=10.0
+
+# 仅 scripts/probe_capture.py（一次性抓包探针）需要，运行主程序不需要
+# playwright>=1.40

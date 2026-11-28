@@ -1,0 +1,12 @@
+# 统一换行，避免 Windows / macOS 协作时 .bat 失效
+* text=auto eol=lf
+
+# Windows 批处理必须是 CRLF，否则 cmd 解析异常
+*.bat text eol=crlf
+
+# 二进制
+*.ico binary
+*.png binary
+*.jpg binary
+*.xlsx binary
+*.exe binary
